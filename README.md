@@ -2,7 +2,7 @@
 
 ### Written by [Cody Lindley](http://codylindley.com/)
 
-_Sponsored by [Frontend Masters](https://frontendmasters.com/), advancing your skills with in-depth, modern front-end engineering courses_
+_Sponsored by [Frontend Masters](https://master.dev/), advancing your skills with in-depth, modern front-end engineering courses_
 
 This is a guide that anyone could use to learn about the practice of front-end development. It broadly outlines and discusses the practice of front-end engineering: how to learn it and what tools are used when practicing it in 2019.
 
@@ -18,7 +18,7 @@ The intention is to release an update to the content yearly.
 
 **Read Online**:
 
-- [https://frontendmasters.com/books/front-end-handbook/2019/](https://frontendmasters.com/books/front-end-handbook/2019/)
+- [https://master.dev/guides/front-end-handbook/2019/](https://master.dev/guides/front-end-handbook/2019/)
 
 **Download**:
 
