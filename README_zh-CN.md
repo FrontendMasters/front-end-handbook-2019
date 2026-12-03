@@ -2,7 +2,7 @@
 
 ### 作者: [Cody Lindley](http://codylindley.com/)
 
-_由 [Frontend Masters](https://frontendmasters.com/)赞助， 通过深入的现代前端开发课程提升您的技能_
+_由 [Frontend Masters](https://master.dev/)赞助， 通过深入的现代前端开发课程提升您的技能_
 
 这是一份任何人都可以用来了解前端开发实践的指南。 它概括地描绘了2019年前端工程的开发实践之路：如何学习前端以及开发实践时使用到了哪些工具。
 
@@ -18,7 +18,7 @@ _由 [Frontend Masters](https://frontendmasters.com/)赞助， 通过深入的�
 
 **在线阅读地址**:
 
-- [https://frontendmasters.com/books/front-end-handbook/2019/](https://frontendmasters.com/books/front-end-handbook/2019/)
+- [https://master.dev/guides/front-end-handbook/2019/](https://master.dev/guides/front-end-handbook/2019/)
 
 **下载**:
 
